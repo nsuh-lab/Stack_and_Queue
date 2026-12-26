@@ -1,0 +1,3 @@
+add_executable(test_my_stack_and_queue Test_TQueue.cpp test_TStack.cpp)
+target_link_libraries(test_my_stack_and_queue PRIVATE TQueue gtest_main TStack)
+add_test(NAME My_Stack_and_Queue_Tests COMMAND test_my_stack_and_queue)
